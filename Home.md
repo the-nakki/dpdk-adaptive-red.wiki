@@ -25,3 +25,5 @@ Every interval seconds
 * beta = decrement factor
 
 To implement ARED algorithm in DPDK, we had to use a DPDK timer. We created a function adaptive_red_timer and we used rte_timer_reset_sync function included in rte_timer.h file. We made this timer call our adaptive red function after a period of 0.5 seconds(used in the adaptive red paper we referenced). 
+
+To check the implementation we were required to run QOS and install packet generator. We created a virtual machine containing Linux OS and installed DPDK on the VM. On our native linux OS we installed packetGen and set it up. We attempted to install Hugepages on the VM but we faced difficulty here.
